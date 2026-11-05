@@ -1,0 +1,26 @@
+{
+  "name": "audiobook-organizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "organize": "tsx src/index.ts --apply",
+    "organize:authors": "tsx src/organize-by-author.ts",
+    "organize:authors:apply": "tsx src/organize-by-author.ts --apply",
+    "migrate:structure": "tsx src/migrate-structure.ts",
+    "migrate:structure:apply": "tsx src/migrate-structure.ts --apply"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "music-metadata": "^12.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

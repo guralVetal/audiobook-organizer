@@ -1,0 +1,1320 @@
+﻿
+------------------------------
+FILE: 1 (10).mp3
+Title: ╨Э╨░ ╨╛╤Б╤В╤А╨╛╨▓╤Ц
+Album: undefined
+Artist: ╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (11).mp3
+Title: ╨Ф╨╖╨▓╨╛╨╜╨╕╨║
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (12).mp3
+Title: ╨Жntermezzo
+Album: undefined
+Artist: ╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (13).mp3
+Title: ╨Я╨╛╨║╨░╤А╨░ ╨▒╨╡╨╖ ╨╖╨╗╨╛╤З╨╕╨╜╤Г
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (14).mp3
+Title: ╨Т╨╡╨╗╨╡╤В╨╡╨╜╤М-╤Б╨╡╨▒╨╡╨╗╤О╨▒╨╡╤Ж╤М
+Album: undefined
+Artist: ╨Ю╤Б╨║╨░╤А ╨г╨░╨╣╨╗╤М╨┤
+Artists: [ '╨Ю╤Б╨║╨░╤А ╨г╨░╨╣╨╗╤М╨┤' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (15).mp3
+Title: ╨С╨╗╨░╨║╨╕╤В╨╜╨░ ╤В╤А╨╛╤П╨╜╨┤╨░
+Album: undefined
+Artist: ╨Ы╨╡╤Б╤П ╨г╨║╤А╨░╤Ч╨╜╨║╨░
+Artists: [ '╨Ы╨╡╤Б╤П ╨г╨║╤А╨░╤Ч╨╜╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (16).mp3
+Title: ╨б╨╝╤Г╨│╨░ ╨┐╤А╨╕╨▒╨╛╤О
+Album: undefined
+Artist: ╨Х╨╗╤Ц╨╖╨░╨▒╨╡╤В ╨С╨╡╨░╤А
+Artists: [ '╨Х╨╗╤Ц╨╖╨░╨▒╨╡╤В ╨С╨╡╨░╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (17).mp3
+Title: ╨Т╨╛╨╢╨┤╤М ╤З╨╡╤А╨▓╨╛╨╜╨╛╤И╨║╤Ц╤А╨╕╤Е
+Album: undefined
+Artist: ╨Ю. ╨У╨╡╨╜╤А╤Ц
+Artists: [ '╨Ю. ╨У╨╡╨╜╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (18).mp3
+Title: ╨Ф╨░╨╗╨╡╨║╨╛ ╨╖╨░ ╨┐╤Ц╨▓╨╜╤Ц╤З
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (19).mp3
+Title: ╨Ч╨░ ╨╝╨╕╤В╤М ╤Й╨░╤Б╤В╤П
+Album: undefined
+Artist: ╨Ю╨╗╨╡╤Б╤М ╨У╨╛╨╜╤З╨░╤А
+Artists: [ '╨Ю╨╗╨╡╤Б╤М ╨У╨╛╨╜╤З╨░╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (2).mp3
+Title: ╨Я╨░╨╗╤Ц╤Ч
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (20).mp3
+Title: ╨Ж╤Б╤В╨╛╤А╤Ц╤П ╨║╨╛╤Е╨░╨╜╨╜╤П (╨▓╨╕╤Б╤В╨░╨▓╨░)
+Album: undefined
+Artist: ╨Х╤А╤Ц╨║ ╨б╤Ц╨│╨░╨╗
+Artists: [ '╨Х╤А╤Ц╨║ ╨б╤Ц╨│╨░╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (21).mp3
+Title: ╨С╤А╨░╤В ╨╜╨░ ╨С╤А╨░╤В╨░
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (22).mp3
+Title: ╨д╨░╨▓╤Б╤В
+Album: undefined
+Artist: ╨У╤А╨╕╨│╨╛╤А╤Ц╨╣ ╨Ъ╨╛╤Б╨╕╨╜╨║╨░
+Artists: [ '╨У╤А╨╕╨│╨╛╤А╤Ц╨╣ ╨Ъ╨╛╤Б╨╕╨╜╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (23).mp3
+Title: ╨Ы╤Ц╤Б╨╛╨▓╨░ ╨┐╤Ц╤Б╨╜╤П
+Album: undefined
+Artist: ╨Ы╨╡╤Б╤П ╨г╨║╤А╨░╤Ч╨╜╨║╨░
+Artists: [ '╨Ы╨╡╤Б╤П ╨г╨║╤А╨░╤Ч╨╜╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (24).mp3
+Title: ╨Э╨╡╨║╤Г╨╗╤М╤В╤Г╤А╨╜╨░
+Album: undefined
+Artist: ╨Ю╨╗╤М╨│╨░ ╨Ъ╨╛╨▒╨╕╨╗╤П╨╜╤Б╤М╨║╨░
+Artists: [ '╨Ю╨╗╤М╨│╨░ ╨Ъ╨╛╨▒╨╕╨╗╤П╨╜╤Б╤М╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (25).mp3
+Title: ╨Т ╤Б╤Г╤В╤Ц╨╜╨║╨╕
+Album: undefined
+Artist: ╨У╤А╨╕╨│╤Ц╤А ╨в╤О╤В╤О╨╜╨╜╨╕╨║
+Artists: [ '╨У╤А╨╕╨│╤Ц╤А ╨в╤О╤В╤О╨╜╨╜╨╕╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (26).mp3
+Title: ╨С╨░╤В╤М╨║╨╛ ╤В╨░ ╨┤╨╛╤З╨║╨░
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (27).mp3
+Title: ╨Я╤Ц╨▓╤В╨╛╤А╨░ ╨╛╤Б╨╡╨╗╨╡╨┤╤Ж╤П
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░
+Artists: [ '╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (28).mp3
+Title: ╨Ф╨╡╨▒╤О╤В
+Album: undefined
+Artist: ╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (29).mp3
+Title: Persona grata
+Album: undefined
+Artist: ╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (3).mp3
+Title: ╨Я╤А╨╛╨╣╨┤╨╕╤Б╨▓╤Ц╤В
+Album: undefined
+Artist: ╨Ь╨░╤А╨║╨╛ ╨Т╨╛╨▓╤З╨╛╨║
+Artists: [ '╨Ь╨░╤А╨║╨╛ ╨Т╨╛╨▓╤З╨╛╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (30).mp3
+Title: ╨Ю╨╣ ╨▓╨╕╨┐╨╕╨╗╨░, ╨▓╨╕╤Е╨╕╨╗╨╕╨╗╨░...
+Album: undefined
+Artist: ╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛
+Artists: [ '╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (31).mp3
+Title: ╨Ь╨╛╨╣╤Б╨╡╨╣ (╨▓╨╕╤Б╤В╨░╨▓╨░)
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛
+Artists: [ '╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (32).mp3
+Title: ╨Я╤А╨╛╤А╨╛╨║ (╨▓╨╕╤Б╤В╨░╨▓╨░)
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨Ъ╨╛╤З╨╡╤А╨│╨░
+Artists: [ '╨Ж╨▓╨░╨╜ ╨Ъ╨╛╤З╨╡╤А╨│╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (33).mp3
+Title: ╨Т╨░╨╖╨░
+Album: undefined
+Artist: ╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Ы╨╕╤Б
+Artists: [ '╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Ы╨╕╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (34).mp3
+Title: ╨У╨╡╤А╨╛╤Б╤В╤А╨░╤В
+Album: undefined
+Artist: ╨Ц╨░╨╜ ╨Я╨╛╨╗╤М ╨б╨░╤А╤В╤А
+Artists: [ '╨Ц╨░╨╜ ╨Я╨╛╨╗╤М ╨б╨░╤А╤В╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (35).mp3
+Title: ╨а╨╛╨║╤Б╨╛╨╗╨░╨╜╨░ (╨Т╨╕╤Б╤В╨░╨▓╨░)
+Album: undefined
+Artist: ╨Я╨░╨▓╨╗╨╛ ╨Ч╨░╨│╤А╨╡╨▒╨╡╨╗╤М╨╜╨╕╨╣
+Artists: [ '╨Я╨░╨▓╨╗╨╛ ╨Ч╨░╨│╤А╨╡╨▒╨╡╨╗╤М╨╜╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (4).mp3
+Title: ╨б╨╝╤Ц╤Е
+Album: undefined
+Artist: ╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Ь╨╕╤Е╨░╨╣╨╗╨╛ ╨Ъ╨╛╤Ж╤О╨▒╨╕╨╜╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (5).mp3
+Title: ╨С╤Ц╨╗╨░ ╨║╨╕╤Ж╤М╨║╨░
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░
+Artists: [ '╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (6).mp3
+Title: ╨Р╤А╤В╨╕╤И╨╛╨║╨╕
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░
+Artists: [ '╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (7).mp3
+Title: ╨Ю╨╗╨╡╤Б╤П
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (8).mp3
+Title: ╨Ъ╨░╨▓╤Г╨╜╨╕
+Album: undefined
+Artist: ╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛
+Artists: [ '╨С╨╛╤А╨╕╤Б ╨У╤А╤Ц╨╜╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1 (9).mp3
+Title: ╨б╨╕╨╜ ╨┐╤А╨╕╤Ч╤Е╨░╨▓
+Album: undefined
+Artist: ╨У╤А╨╕╨│╤Ц╤А ╨в╤О╤В╤О╨╜╨╜╨╕╨║
+Artists: [ '╨У╤А╨╕╨│╤Ц╤А ╨в╤О╤В╤О╨╜╨╜╨╕╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: 1.mp3
+Title: ╨Я╨╛╤Б╤В╤А╤Ц╨╗ ╨╜╨░ ╤Б╤Е╨╛╨┤╨░╤Е
+Album: undefined
+Artist: ╨о╤А╤Ц╨╣ ╨и╨╛╨▓╨║╨╛╨┐╨╗╤П╤Б
+Artists: [ '╨о╤А╤Ц╨╣ ╨и╨╛╨▓╨║╨╛╨┐╨╗╤П╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (10).mp3
+Title: ╨Т╨╛╨╗╤М╨╜╨╡ ╨║╨╛╤Е╨░╨╜╨╜╤П
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣
+Artists: [ '╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (11).mp3
+Title: ╨Ч╨░╨▒╨░╨▓╨╜╨╕╨╣ ╨▓╨╡╤З╤Ц╤А
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░
+Artists: [ '╨Ю╨╗╨╡╨╜╨░ ╨Я╤З╤Ц╨╗╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (12).mp3
+Title: ╨Ъ╤А╨░╨╝╨╜╨╕╤Ж╤П ╤Б╨▓╤Ц╤В╤Ц╨▓
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (13).mp3
+Title: ╨С╨╛╨│ ╨╣╨╛╨│╨╛ ╨▒╨░╤В╤М╨║╤Ц╨▓
+Album: undefined
+Artist: ╨Ф╨╢╨╡╨║ ╨Ы╨╛╨╜╨┤╨╛╨╜
+Artists: [ '╨Ф╨╢╨╡╨║ ╨Ы╨╛╨╜╨┤╨╛╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (14).mp3
+Title: ╨Э╨░ ╤В╨╛╨╣ ╨▒╤Ц╨║
+Album: undefined
+Artist: ╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛
+Artists: [ '╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (15).mp3
+Title: ╨С╨░╤В╤Г╤А╨╕╨╜
+Album: undefined
+Artist: ╨С╨╛╨│╨┤╨░╨╜ ╨Ы╨╡╨┐╨║╨╕╨╣
+Artists: [ '╨С╨╛╨│╨┤╨░╨╜ ╨Ы╨╡╨┐╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (16).mp3
+Title: ╨б╤В╨░╤А╨╛╤Б╨▓╤Ц╤В╤Б╤М╨║╤Ц ╨▒╨░╤В╤О╤И╨║╨╕ ╤В╨░ ╨╝╨░╤В╤Г╤И╨║╨╕
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣
+Artists: [ '╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (17).mp3
+Title: ╨Э╨╡╨▓╨╡╨╗╨╕╤З╨║╨░ ╨┤╤А╨░╨╝╨░
+Album: undefined
+Artist: ╨Т╨░╨╗╨╡╤А'╤П╨╜ ╨Я╤Ц╨┤╨╝╨╛╨│╨╕╨╗╤М╨╜╨╕╨╣
+Artists: [ "╨Т╨░╨╗╨╡╤А'╤П╨╜ ╨Я╤Ц╨┤╨╝╨╛╨│╨╕╨╗╤М╨╜╨╕╨╣" ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (18).mp3
+Title: ╨С╨╛╤А╨╕╤Б╨╗╨░╨▓ ╨б╨╝╤Ц╤Ф╤В╤М╤Б╤П
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛
+Artists: [ '╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (19).mp3
+Title: ╨Т╨╡╨╗╤М╨┤
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (2).mp3
+Title: ╨Р ╤Й╨╡ ╨╝╨╕ ╨▓╨╕╨│╤Г╨╗╤О╤Ф╨╝╨╛ ╤Б╨╛╨▒╨░╨║
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (20).mp3
+Title: ╨Ъ╨╛╤А╨╛╨╗╤М ╨╡╨╗╤М╤Д╤Ц╨▓
+Album: undefined
+Artist: ╨д╤Ц╨╗╤Ц╨┐ ╨Ф╤Ц╨║
+Artists: [ '╨д╤Ц╨╗╤Ц╨┐ ╨Ф╤Ц╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (21).mp3
+Title: ╨б╨▓╤Ц╤В╨╗╤П╤З╨╛╨║
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨╜╨░ ╨з╨╡╨┐╤Ц╨╗╨║╨░
+Artists: [ '╨Ю╨╗╨╡╨╜╨░ ╨з╨╡╨┐╤Ц╨╗╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (22).mp3
+Title: ╨Р╤А╨╝╤Ц╤П ╨▒╨╡╨╖ ╨┤╨╡╤А╨╢╨░╨▓╨╕
+Album: undefined
+Artist: ╨в╨░╤А╨░╤Б ╨С╤Г╨╗╤М╨▒╨░-╨С╨╛╤А╨╛╨▓╨╡╤Ж╤М
+Artists: [ '╨в╨░╤А╨░╤Б ╨С╤Г╨╗╤М╨▒╨░-╨С╨╛╤А╨╛╨▓╨╡╤Ж╤М' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (23).mp3
+Title: ╨Ж ╤Б╨╛╨╜╤Ж╨╡ ╤Б╤Е╨╛╨┤╨╕╤В╤М (╨д╤Ц╤Ф╤Б╤В╨░)
+Album: undefined
+Artist: ╨Х╤А╨╜╨╡╤Б╤В ╨е╨╡╨╝╤Ц╨╜╨│╤Г╨╡╨╣
+Artists: [ '╨Х╤А╨╜╨╡╤Б╤В ╨е╨╡╨╝╤Ц╨╜╨│╤Г╨╡╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (24).mp3
+Title: ╨Ч╨┤╨░╨▓╨░╨╣╤Б╤П ╨░╨▒╨╛ ╨▒╨╕╨╣╤Б╤П
+Album: undefined
+Artist: ╨б╨╡╨╜╨┤╤Ц ╨Ь╤Ц╤В╤З╨╡╨╗╨╗
+Artists: [ '╨б╨╡╨╜╨┤╤Ц ╨Ь╤Ц╤В╤З╨╡╨╗╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (25).mp3
+Title: ╨п╨║ ╤А╨╛╨╖╨╝╨╛╨▓╨╗╤П╤В╨╕ ╨╖ ╨┤╤Ц╨▓╤З╨░╤В╨░╨╝╨╕ ╨╜╨░ ╨▓╨╡╤З╤Ц╤А╨║╨░╤Е
+Album: undefined
+Artist: ╨Э╤Ц╨╗ ╥Р╨╡╨╣╨╝╨░╨╜
+Artists: [ '╨Э╤Ц╨╗ ╥Р╨╡╨╣╨╝╨░╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (26).mp3
+Title: ╨б╨╗╨╛╨▓╨╛ ╨╖╨░ ╤В╨╛╨▒╨╛╤О, ╨б╤В╨░╨╗╤Ц╨╜╨╡
+Album: undefined
+Artist: ╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛
+Artists: [ '╨Т╨╛╨╗╨╛╨┤╨╕╨╝╨╕╤А ╨Т╨╕╨╜╨╜╨╕╤З╨╡╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (27).mp3
+Title: ╨Ъ╨╛╤В╤А╨░ ╨│╨╛╨┤╨╕╨╜╨░?
+Album: undefined
+Artist: ╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓
+Artists: [ '╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (28).mp3
+Title: ╨б╨╛╨▒╨╛╤А
+Album: undefined
+Artist: ╨Ю╨╗╨╡╤Б╤М ╨У╨╛╨╜╤З╨░╤А
+Artists: [ '╨Ю╨╗╨╡╤Б╤М ╨У╨╛╨╜╤З╨░╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (29).mp3
+Title: ╨Ы╨╕╤Б╤В ╨д╨╡╨╜╤Ц╨║╤Б╤Г
+Album: undefined
+Artist: ╨д╤А╨╡╨┤╨╡╤А╤Ц╨║ ╨С╤А╨░╤Г╨╜
+Artists: [ '╨д╤А╨╡╨┤╨╡╤А╤Ц╨║ ╨С╤А╨░╤Г╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (3).mp3
+Title: ╨Ф╨╛╨╗╨╕╨╜╨░ ╨┐╨░╨▓╤Г╨║╤Ц╨▓
+Album: undefined
+Artist: ╨У╨╡╤А╨▒╨╡╤А╤В ╨Т╨╡╨╗╤Б
+Artists: [ '╨У╨╡╤А╨▒╨╡╤А╤В ╨Т╨╡╨╗╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (30).mp3
+Title: ╨Ч╨░╤З╤Ц╨┐╨║╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (31).mp3
+Title: ╨Ъ╨╛╤Б╨░
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (32).mp3
+Title: ╨Ч╨░╤Ф╤Ж╤М
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (33).mp3
+Title: ╨Ы╤О╨┤╨╕╨╜╨░ ╤Г ╨┐╨╛╤И╤Г╨║╨░╤Е ╤Б╨┐╤А╨░╨▓╨╢╨╜╤М╨╛╨│╨╛ ╤Б╨╡╨╜╤Б╤Г
+Album: undefined
+Artist: ╨Т╤Ц╨║╤В╨╛╤А ╨д╤А╨░╨╜╨║╨╗
+Artists: [ '╨Т╤Ц╨║╤В╨╛╤А ╨д╤А╨░╨╜╨║╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (34).mp3
+Title: ╨б╨░╨╝ ╨▓ ╨╛╨║╨╡╨░╨╜╤Ц
+Album: undefined
+Artist: ╨Р╨╗╨╡╨╜ ╨С╨╛╨╝╨▒╨░╤А
+Artists: [ '╨Р╨╗╨╡╨╜ ╨С╨╛╨╝╨▒╨░╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (35).mp3
+Title: ╨и╤В╤А╨╡╨╕╠Ж╨║╨▒╤А╨╡╤Е╨╡╤А
+Album: undefined
+Artist: ╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓
+Artists: [ '╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (36).mp3
+Title: ╨Ч╨░╨┐╨╛╨▓╤Ц╨┤╨╜╨░ ╨╖╨╛╨╜╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (37).mp3
+Title: ╨Ц╨╕╤В╤В╤П ╨║╨╛╤А╨╛╤В╨║╨╡
+Album: undefined
+Artist: ╨Ь╨░╤А╤Ц╤П ╨Ь╨░╤В╤Ц╨╛╤Б
+Artists: [ '╨Ь╨░╤А╤Ц╤П ╨Ь╨░╤В╤Ц╨╛╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (38).mp3
+Title: ╨С╤Ц╨╗╤З╨╕╨╜╨╡ ╨║╨╛╨╗╨╡╤Б╨╛
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (39).mp3
+Title: ╨б╨┐╨░╨┤╨╛╨║ ╨▓i╨║╤Г
+Album: undefined
+Artist: ╨а╨╛╨╝╨░╨╜ ╨Р╨╜╨┤╤А╤Ц╤П╤И╨╕╨║
+Artists: [ '╨а╨╛╨╝╨░╨╜ ╨Р╨╜╨┤╤А╤Ц╤П╤И╨╕╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (4).mp3
+Title: ╨Ф╤Ц╨▓╨╛╤З╨╡ ╤Б╨╡╤А╤Ж╨╡
+Album: undefined
+Artist: ╨Я╨░╨╜╤В╨╡╨╗╨╡╨╣╨╝╨╛╨╜ ╨Ъ╤Г╨╗╤Ц╤И
+Artists: [ '╨Я╨░╨╜╤В╨╡╨╗╨╡╨╣╨╝╨╛╨╜ ╨Ъ╤Г╨╗╤Ц╤И' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (40).mp3
+Title: ╨Ф╨╕╤Б╤Ж╨╕╨┐╨╗╤Ц╨╜╨░ тАУ ╤Ж╨╡ ╤Б╨▓╨╛╨▒╨╛╨┤╨░
+Album: undefined
+Artist: ╨Ф╨╢╨╛╨║╨╛ ╨Т╤Ц╨╗╨╗╤Ц╨╜╨║
+Artists: [ '╨Ф╨╢╨╛╨║╨╛ ╨Т╤Ц╨╗╨╗╤Ц╨╜╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (41).mp3
+Title: ╨Ы╨╡╨╗╤М ╤Ц ╨Я╨╛╨╗╨╡╨╗╤М
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛
+Artists: [ '╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (42).mp3
+Title: ╨Ч╨░╨║╨╛╨╗╨╛╤В ╤А╤П╤В╤Г╨▓╨░╨╗╤М╨╜╨╛╨│╨╛ ╤З╨╛╨▓╨╜╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (43).mp3
+Title: ╨в╨░╨╝ ╨┤╨╡ ╨┐╨╛╤Е╨╛╨▓╨░╨╜╨╛ ╨Р╨┤╨╡╨╗╤М
+Album: undefined
+Artist: ╨Р╨╜╨┤╤А╤Ц╨╣ ╨Ъ╨╛╨║╨╛╤В╤О╤Е╨░
+Artists: [ '╨Р╨╜╨┤╤А╤Ц╨╣ ╨Ъ╨╛╨║╨╛╤В╤О╤Е╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (44).mp3
+Title: ╨а╨╡╨╣╤Б ╨╝╨╛╨╗╨╛╤З╨╜╨╛╨│╨╛ ╤Д╤Г╤А╨│╨╛╨╜╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (45).mp3
+Title: ╨Ъ╤А╨╛╨▓ ╨╜╨░ ╤Б╨╜╤Ц╨│╤Г
+Album: undefined
+Artist: ╨о ╨Э╨╡╤Б╨▒╤М╨╛
+Artists: [ '╨о ╨Э╨╡╤Б╨▒╤М╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (46).mp3
+Title: ╨Х╨║╤Б╨┐╨╛╨╜╨░╤В
+Album: undefined
+Artist: ╨в╨░╤Ц╤Б ╨Т╨╛╨│╨╜╨╕╨║
+Artists: [ '╨в╨░╤Ц╤Б ╨Т╨╛╨│╨╜╨╕╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (47).mp3
+Title: ╨Ю╤Б╨╛╨▒╨╗╨╕╨▓╨╕╨╣ ╤Б╤В╨░╤А╨░╤В╨╡╨╗╤М╤Б╤М╨║╨╕╨╣
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (48).mp3
+Title: ╨б╨╛╨╜╤П╤З╨╜╤Ц ╨▓╤Ц╤В╤А╨╕╨╗╨░
+Album: undefined
+Artist: ╨Р╤А╤В╤Г╤А ╨Ъ╨╗╨░╤А╨║
+Artists: [ '╨Р╤А╤В╤Г╤А ╨Ъ╨╗╨░╤А╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (49).mp3
+Title: ╨Я╤А╨╕╨▓╨╛╤А╨╛╤В╨╜╨╡ ╨╖╤Ц╨╗╨╗╤П ╨Р╨╣╨║╤Ц ╨и╨╛╨╡╨╜╤И╤В╨░╨╣╨╜╨░
+Album: undefined
+Artist: ╨Ю.╨У╨╡╨╜╤А╤Ц
+Artists: [ '╨Ю.╨У╨╡╨╜╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (5).mp3
+Title: ╨Ф╨╛╨▓╨│╨░ ╨▓╨░╤Е╤В╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (50).mp3
+Title: ╨Р╨▒╤Б╨╛╨╗╤О╤В╨╜╨░ ╨╖╨▒╤А╨╛╤П
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (51).mp3
+Title: ╨е╤А╨╛╨╜╤Ц╨║╨░ ╨▓╨▒╨╕╨▓╤Б╤В╨▓╨░, ╨┐╤А╨╛ ╤П╨║╨╡ ╨▓╤Б╤Ц ╨╖╨╜╨░╨╗╨╕ ╨╖╨░╨╖╨┤╨░╨╗╨╡╨│╤Ц╨┤╤М
+Album: undefined
+Artist: ╨У╨░╨▒╤А╤Ц╨╡╨╗╤М ╨У╨░╤А╤Б╤Ц╤П ╨Ь╨░╤А╨║╨╡╤Б
+Artists: [ '╨У╨░╨▒╤А╤Ц╨╡╨╗╤М ╨У╨░╤А╤Б╤Ц╤П ╨Ь╨░╤А╨║╨╡╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (52).mp3
+Title: ╨Ф╤Ц╨▓╤З╨╕╨╜╨░ ╤Г ╨┐╨╛╤В╤П╨│╤Г
+Album: undefined
+Artist: ╨Я╨╛╨╗╨░ ╨У╨╛╤Г╨║╤Ц╨╜╨╖
+Artists: [ '╨Я╨╛╨╗╨░ ╨У╨╛╤Г╨║╤Ц╨╜╨╖' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (53).mp3
+Title: ╨Ч╨░ ╤А╤Ц╤З╨║╨╛╤О ╨▓ ╨╖╨░╤В╤Ц╨╜╨║╤Г ╨┤╨╡╤А╨╡╨▓
+Album: undefined
+Artist: ╨Х╤А╨╜╨╡╤Б╤В ╨е╨╡╨╝╤Ц╨╜╨│╤Г╨╡╨╣
+Artists: [ '╨Х╤А╨╜╨╡╤Б╤В ╨е╨╡╨╝╤Ц╨╜╨│╤Г╨╡╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (54).mp3
+Title: ╨г ╨╜╨╡╨┤╤Ц╨╗╤О ╤А╨░╨╜╨╛ ╨╖╤Ц╨╗╨╗╤П ╨║╨╛╨┐╨░╨╗╨░
+Album: undefined
+Artist: ╨Ю╨╗╤М╨│╨░ ╨Ъ╨╛╨▒╨╕╨╗╤П╨╜╤Б╤М╨║╨░
+Artists: [ '╨Ю╨╗╤М╨│╨░ ╨Ъ╨╛╨▒╨╕╨╗╤П╨╜╤Б╤М╨║╨░' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (55).mp3
+Title: ╨Ъ╨╛╨╖╨░╤Ж╤М╨║╨░ ╨┐╨╛╨╝╤Б╤В╨░
+Album: undefined
+Artist: ╨Р╨╜╨┤╤А╤Ц╨╣ ╨з╨░╨╣╨║╨╛╨▓╤Б╤М╨║╨╕╨╣
+Artists: [ '╨Р╨╜╨┤╤А╤Ц╨╣ ╨з╨░╨╣╨║╨╛╨▓╤Б╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (56).mp3
+Title: ╨б╨┐╨╗╤П╤З╨╕╨╣ ╨║╤А╨░╤Б╨╡╨╜╤М
+Album: undefined
+Artist: ╨Р╤А╤В╤Г╤А ╨Ъ╨╗╨░╤А╨║
+Artists: [ '╨Р╤А╤В╤Г╤А ╨Ъ╨╗╨░╤А╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (57).mp3
+Title: ╨Ч╨╛╤А╤П╨╜╨╕╨╣ ╨┤╨╡╤Б╨░╨╜╤В
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨е╨░╨╣╨╜╨╗╨░╨╣╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (58).mp3
+Title: ╨Ь╨╕╤А╨╛╤В╨▓╨╛╤А╨╡╤Ж╤М
+Album: undefined
+Artist: ╨Ы╤О╨▒╨║╨╛ ╨Ф╨╡╤А╨╡╤И
+Artists: [ '╨Ы╤О╨▒╨║╨╛ ╨Ф╨╡╤А╨╡╤И' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (59).mp3
+Title: ╨а╤Г╨║╨░ ╨┤╨╛╨┐╨╛╨╝╨╛╨│╨╕
+Album: undefined
+Artist: ╨Ъ╨╗╨╛╨┤╤Ц╨╜ ╨У╤А╤Ц╨│╨│╤Б
+Artists: [ '╨Ъ╨╗╨╛╨┤╤Ц╨╜ ╨У╤А╤Ц╨│╨│╤Б' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (6).mp3
+Title: ╨Ь╨░╤А╤Б╤Ц╨░╨╜╤Б╤М╨║╤Ц ╤Е╤А╨╛╨╜╤Ц╨║╨╕
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (60).mp3
+Title: ╨Ч╨░╨┐╨░╤Е ╨┤╤Г╨╝╨║╨╕
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (61).mp3
+Title: ╨Ю╤Б╤В╨░╨╜╨╜╤Ц╨╣ ╨╗╨╕╤Б╤В╨╛╨║
+Album: undefined
+Artist: ╨Ю.╨У╨╡╨╜╤А╤Ц
+Artists: [ '╨Ю.╨У╨╡╨╜╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (62).mp3
+Title: ╨Ю ╤З╤Г╨┤╨╛╨▓╨╕╨╣ ╤В╨╗╤Ц╨╜╨╜╨╕╨╣ ╤Б╨▓╤Ц╤В
+Album: undefined
+Artist: ╨У╨╡╨╣╨╗╤Ц ╨Ъ╨╡╨╝╨┐╨▒╨╡╨╗╨╗
+Artists: [ '╨У╨╡╨╣╨╗╤Ц ╨Ъ╨╡╨╝╨┐╨▒╨╡╨╗╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (63).mp3
+Title: ╨б╨╜╤Ц╨│, ╨┤╨╖╨╡╤А╨║╨░╨╗╨╛, ╤П╨▒╨╗╤Г╨║╨╛
+Album: undefined
+Artist: ╨Э╤Ц╨╗ ╥Р╨╡╨╣╨╝╨░╨╜
+Artists: [ '╨Э╤Ц╨╗ ╥Р╨╡╨╣╨╝╨░╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (64).mp3
+Title: ╨ж╤Ц╨╗╨║╨╛╨╝ ╨▓╨╕╨┐╨░╨┤╨║╨╛╨▓╨╛
+Album: undefined
+Artist: ╨Ъ╨╗╨╕╨╝ ╨Я╨╛╨╗╤Ц╤Й╤Г╨║
+Artists: [ '╨Ъ╨╗╨╕╨╝ ╨Я╨╛╨╗╤Ц╤Й╤Г╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (65).mp3
+Title: ╨е╨╗╨╛╨┐╤Ж╤Ц, ╨▓╨╕╤А╨╛╤Й╤Г╨╣╤В╨╡ ╨▓╨╡╨╗╨╡╤В╨╡╨╜╤Б╤М╨║╤Ц ╨│╤А╨╕╨▒╨╕ ╤Г ╨┐╤Ц╨┤╨▓╨░╨╗╤Ц
+Album: undefined
+Artist: ╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц
+Artists: [ '╨а╨╡╨╣ ╨С╤А╨╡╨┤╨▒╨╡╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (66).mp3
+Title: ╨Р╤А╤Б╨╡╨╜ ╨Ы╤О╨┐╨╡╨╜ - ╤И╨╗╤П╤Е╨╡╤В╨╜╨╕╨╣ ╨│╤А╨░╨▒╤Ц╨╢╨╜╨╕╨║
+Album: undefined
+Artist: ╨Ь╨╛╤А╤Ц╤Б ╨Ы╨╡╨▒╨╗╨░╨╜
+Artists: [ '╨Ь╨╛╤А╤Ц╤Б ╨Ы╨╡╨▒╨╗╨░╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (67).mp3
+Title: ╨б╨░╤Б╨╡╨║╤Б╤М╨║╨╕╨╣ ╨▓╨░╨╝╨┐╤Ц╤А
+Album: undefined
+Artist: ╨Р╤А╤В╤Г╤А ╨Ъ╨╛╨╜╨░╨╜ ╨Ф╨╛╨╣╨╗
+Artists: [ '╨Р╤А╤В╤Г╤А ╨Ъ╨╛╨╜╨░╨╜ ╨Ф╨╛╨╣╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (68).mp3
+Title: ╨Ч╨░╨╝╨╛╨║ ╤Г ╨Ъ╨░╤А╨┐╨░╤В╨░╤Е
+Album: undefined
+Artist: ╨Ц╤О╨╗╤М ╨Т╨╡╤А╨╜
+Artists: [ '╨Ц╤О╨╗╤М ╨Т╨╡╤А╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (69).mp3
+Title: ╨Э╨░╨╖╨╕╨▓╨░╨╣╤В╨╡ ╨╣╨╛╨│╨╛ ╨┤╨╡╨╝╨╛╨╜╨╛╨╝
+Album: undefined
+Artist: ╨У╨╡╨╜╤А╤Ц ╨Ъ╨░╤В╨╜╨╡╤А
+Artists: [ '╨У╨╡╨╜╤А╤Ц ╨Ъ╨░╤В╨╜╨╡╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (7).mp3
+Title: ╨Ч╨╜╨╛╨▓╤Г ╨╣ ╨╖╨╜╨╛╨▓╤Г
+Album: undefined
+Artist: ╨С╨╡╨╜ ╨Х╨╗╤В╨╛╨╜
+Artists: [ '╨С╨╡╨╜ ╨Х╨╗╤В╨╛╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (70).mp3
+Title: ╨С╨░╨│╨░╤З, ╨▒╤Ц╨┤╨╜╤П╨║
+Album: undefined
+Artist: ╨Ж╤А╨▓╤Ц╨╜ ╨и╨╛╤Г
+Artists: [ '╨Ж╤А╨▓╤Ц╨╜ ╨и╨╛╤Г' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (71).mp3
+Title: ╨Т╤Ц╨┤╨┐╨╛╤З╨╕╨╜╨╛╨║ ╤Г ╤Б╨░╨╜╨░╤В╨╛╤А╤Ц╤Ч
+Album: undefined
+Artist: ╨Ю╨╗╨╡╨║╤Б╨░╨╜╨┤╤А ╨Ь╨╛╨╗╨╛╨┤╨╡╤Ж╤М╨║╨╕╨╣
+Artists: [ '╨Ю╨╗╨╡╨║╤Б╨░╨╜╨┤╤А ╨Ь╨╛╨╗╨╛╨┤╨╡╤Ж╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (72).mp3
+Title: ╨Ч╨░ ╨╖╨│╨╛╨┤╨╛╤О
+Album: undefined
+Artist: ╨д╨╗╨╛╤А╨░ ╨д╨╗╨╡╤В╤З╨╡╤А
+Artists: [ '╨д╨╗╨╛╤А╨░ ╨д╨╗╨╡╤В╤З╨╡╤А' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (73).mp3
+Title: ╨б╨▓╤Ц╤В╨╛╨│╨╗╤П╨┤ ╤Г╨║╤А╨░╤Ч╨╜╤Б╤М╨║╨╛╨│╨╛ ╨╜╨░╤А╨╛╨┤╤Г. ╨Х╤Б╨║╤Ц╨╖ ╤Г╨║╤А╨░╤Ч╨╜╤Б╤М╨║╨╛╤Ч ╨╝╤Ц╤Д╨╛╨╗╨╛╨│╤Ц╤Ч
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣
+Artists: [ '╨Ж╨▓╨░╨╜ ╨Э╨╡╤З╤Г╨╣-╨Ы╨╡╨▓╨╕╤Ж╤М╨║╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (74).mp3
+Title: ╨Я╨░╨╗╨╛╨╝╨╜╨╕╤Ж╤В╨▓╨╛ ╨╜╨░ ╨Ч╨╡╨╝╨╗╤О
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (75).mp3
+Title: ╨ж╨╡ ╨▒╤Г╨╗╨╛ ╤В╨░╨║ ╨╜╨╡╨┤╨░╨▓╨╜╨╛
+Album: undefined
+Artist: ╨Ь╨╕╤А╨╛╤Б╨╗╨░╨▓ ╨Ж╤А╤З╨░╨╜
+Artists: [ '╨Ь╨╕╤А╨╛╤Б╨╗╨░╨▓ ╨Ж╤А╤З╨░╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (76).mp3
+Title: ╨Я╨╛╨▓╨╡╤А╨╜╨╡╨╜╨╜╤П ╨╗╤О╨┤╨╕╨╜╨╕
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨и╨╡╨║╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (77).mp3
+Title: ╨Фi╨╝ ╨╜╨░ ╨│╨╛╤Аi
+Album: undefined
+Artist: ╨Т╨░╨╗╨╡╤А╤Ц╨╣ ╨и╨╡╨▓╤З╤Г╨║
+Artists: [ '╨Т╨░╨╗╨╡╤А╤Ц╨╣ ╨и╨╡╨▓╤З╤Г╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (78).mp3
+Title: ╨Я╤В╨░╤Е╨╕
+Album: undefined
+Artist: ╨Ф╨░╤Д╨╜╨░ ╨┤╤О ╨Ь╨╛╤А'╤Ф
+Artists: [ "╨Ф╨░╤Д╨╜╨░ ╨┤╤О ╨Ь╨╛╤А'╤Ф" ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (79).mp3
+Title: ╨Ж ╤Й╨╛ ╨▓╨╛╨╜╨╛ ╤В╨░╨║╨╡ - ╨║╨╛╤Е╨░╨╜╨╜╤П?
+Album: undefined
+Artist: ╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓
+Artists: [ '╨Р╨╣╨╖╨╡╨║ ╨Р╨╖╤Ц╨╝╨╛╨▓' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (8).mp3
+Title: ╨Ч╨░╤Е╨╛╨▓╨░╨╜╨╕╨╣ ╨╖╨░╨┐╨╛╨▓╤Ц╤В
+Album: undefined
+Artist: ╨Р╨│╨░╤В╨░ ╨Ъ╤А╤Ц╤Б╤В╤Ц
+Artists: [ '╨Р╨│╨░╤В╨░ ╨Ъ╤А╤Ц╤Б╤В╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (80).mp3
+Title: ╨Я╤А╨╛ ╨▓╤Ц╨╣╤Б╤М╨║╨╛╨▓╨╡ ╨╝╨╕╤Б╤В╨╡╤Ж╤В╨▓╨╛. ╨Ф╨╡╤А╨╢╨░╨▓╨╡╤Ж╤М
+Album: undefined
+Artist: ╨Э╤Ц╨║╨║╨╛╨╗╨╛ ╨Ь╨░╨║╤Ц╨░╨▓╨╡╨╗╨╗╤Ц
+Artists: [ '╨Э╤Ц╨║╨║╨╛╨╗╨╛ ╨Ь╨░╨║╤Ц╨░╨▓╨╡╨╗╨╗╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (81).mp3
+Title: ╨Я╨╛╨║╨╛╨╗╤Ц╨╜╨╜╤П, ╤Й╨╛ ╨┤╨╛╤Б╤П╨│╨╗╨╛ ╨╝╨╡╤В╨╕
+Album: undefined
+Artist: ╨Ъ╨╗╤Ц╤Д╤Д╨╛╤А╨┤ ╨б╤Ц╨╝╨░╨║
+Artists: [ '╨Ъ╨╗╤Ц╤Д╤Д╨╛╤А╨┤ ╨б╤Ц╨╝╨░╨║' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (82).mp3
+Title: ╨У╨╛╨╗╨╛╨▓╨░ ╨п╨║╨╛╨▓╨░
+Album: undefined
+Artist: ╨Ы╤О╨▒╨║╨╛ ╨Ф╨╡╤А╨╡╤И
+Artists: [ '╨Ы╤О╨▒╨║╨╛ ╨Ф╨╡╤А╨╡╤И' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (83).mp3
+Title: ╨Ц╨╡╤А╤В╨▓╨╕ ╨╗╤О╨▒╨╛╨▓╤Ц
+Album: undefined
+Artist: ╨Ю.╨У╨╡╨╜╤А╤Ц
+Artists: [ '╨Ю.╨У╨╡╨╜╤А╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (84).mp3
+Title: ╨Ы╤О╨┤╨╕╨╜╨░ ╨▒╤Ц╨╢╨╕╤В╤М ╨╜╨░╨┤ ╨┐╤А╤Ц╤А╨▓╨╛╤О
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨С╨░╨│╤А╤П╨╜╨╕╨╣
+Artists: [ '╨Ж╨▓╨░╨╜ ╨С╨░╨│╤А╤П╨╜╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book (9).mp3
+Title: ╨Ы╨╕╤Е╤Ц ╨╗╤О╨┤╨╕
+Album: undefined
+Artist: ╨Я╨░╨╜╨░╤Б ╨Ь╨╕╤А╨╜╨╕╨╣
+Artists: [ '╨Я╨░╨╜╨░╤Б ╨Ь╨╕╤А╨╜╨╕╨╣' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book.mp3
+Title: ╨з╨░╨╣╨║╨░ ╨Ф╨╢╨╛╨╜╨░╤В╨░╨╜ ╨Ы╤Ц╨▓╤Ц╨╜╨│╤Б╤В╨╛╨╜
+Album: undefined
+Artist: ╨С╨░╤Е ╨а╤Ц╤З╨░╤А╨┤
+Artists: [ '╨С╨░╤Е ╨а╤Ц╤З╨░╤А╨┤' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: book_╨Ъ╤Г╨╗╤Ц╤И.mp3
+Title: ╨Я╤А╨╛ ╨╖╨╗╨╛╨┤╤Ц╤П ╤Г ╤Б╨╡╨╗╤Ц ╨У╨░╨║╤Ц╨▓╨╜╨╕╤Ж╤Ц
+Album: undefined
+Artist: ╨Я╨░╨╜╤В╨╡╨╗╨╡╨╣╨╝╨╛╨╜ ╨Ъ╤Г╨╗╤Ц╤И
+Artists: [ '╨Я╨░╨╜╤В╨╡╨╗╨╡╨╣╨╝╨╛╨╜ ╨Ъ╤Г╨╗╤Ц╤И' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨У╤А╨╕╨│╨╛╤А╤Ц╨╣_╨Ъ╨▓╤Ц╤В╨║╨░_╨Ю╤Б╨╜╨╛╨▓&#039;╤П╨╜╨╡╨╜╨║╨╛_╨Ъ╨╛╨╖╨╕╤А_╨┤╤Ц╨▓╨║╨░.mp3
+Title: ╨Ъ╨╛╨╖╨╕╤А-╨┤╤Ц╨▓╨║╨░
+Album: undefined
+Artist: ╨У╤А╨╕╨│╨╛╤А╤Ц╨╣ ╨Ъ╨▓╤Ц╤В╨║╨░-╨Ю╤Б╨╜╨╛╨▓'╤П╨╜╨╡╨╜╨║╨╛
+Artists: [ "╨У╤А╨╕╨│╨╛╤А╤Ц╨╣ ╨Ъ╨▓╤Ц╤В╨║╨░-╨Ю╤Б╨╜╨╛╨▓'╤П╨╜╨╡╨╜╨║╨╛" ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨У╤Г╤Ж╨░╨╗╨╛ ╨Д╨▓╨│╨╡╨╜ - ╨У╨╛╨╗╨╛╨┤╨╛╨╝╨╛╤А.mp3
+Title: ╨У╨╛╨╗╨╛╨┤╨╛╨╝╨╛╤А
+Album: undefined
+Artist: ╨Д╨▓╨│╨╡╨╜ ╨У╤Г╤Ж╨░╨╗╨╛
+Artists: [ '╨Д╨▓╨│╨╡╨╜ ╨У╤Г╤Ж╨░╨╗╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Х╨┐╨┐╨╗╨▒╨╛╨╝ ╨Х╨╜╨╜ - ╨Ж╤Б╤В╨╛╤А╤Ц╤П ╨У╨г╨Ы╨Р╨У╤Г.mp3
+Title: ╨Ж╤Б╤В╨╛╤А╤Ц╤П ╨У╨г╨Ы╨Р╨У╤Г
+Album: undefined
+Artist: ╨Х╨┐╨┐╨╗╨▒╨╛╨╝ ╨Х╨╜╨╜
+Artists: [ '╨Х╨┐╨┐╨╗╨▒╨╛╨╝ ╨Х╨╜╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Ъ╨╛╨╗╨▒╤Ц_╨а╨╛╨▒╨╡╤А╤В_╨Ф╨╡╤Б╤П╤В╨░_╤З╨░╤Б╤В╨╕╨╜╨░_╨╝╤Ц╨╗╤М╨╣╨╛╨╜╨░.mp3
+Title: ╨Ф╨╡╤Б╤П╤В╨░ ╤З╨░╤Б╤В╨╕╨╜╨░ ╨╝╤Ц╨╗╤М╨╣╨╛╨╜╨░
+Album: undefined
+Artist: ╨а╨╛╨▒╨╡╤А╤В ╨Ъ╨╛╨╗╨▒╤Ц
+Artists: [ '╨а╨╛╨▒╨╡╤А╤В ╨Ъ╨╛╨╗╨▒╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Ъ╨╛╨╜╨░╨╜_╨Ф╨╛╨╣╨╗_╨Р╤А╤В╤Г╤А_╨в╨░╤Ф╨╝╨╜╨╕╤Ж╤П_╨С╨╛╤Б╨║╨╛╨╝╨▒╤Б╤М╨║╨╛╤Ч_╨┤╨╛╨╗╨╕╨╜╨╕.mp3
+Title: ╨в╨░╤Ф╨╝╨╜╨╕╤Ж╤П ╨С╨╛╤Б╨║╨╛╨╝╨▒╤Б╤М╨║╨╛╤Ч ╨┤╨╛╨╗╨╕╨╜╨╕
+Album: undefined
+Artist: ╨Р╤А╤В╤Г╤А ╨Ъ╨╛╨╜╨░╨╜ ╨Ф╨╛╨╣╨╗
+Artists: [ '╨Р╤А╤В╤Г╤А ╨Ъ╨╛╨╜╨░╨╜ ╨Ф╨╛╨╣╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Ъ╤А╤Ц╤Б╤В╤Ц_╨Р╨│╨░╤В╨░_╨Ч╨╜╨░╤Е╤Ц╨┤╨║╨░_╤Г_╨▒╤Ц╨▒╨╗╤Ц╨╛╤В╨╡╤Ж╤Ц.mp3
+Title: ╨Ч╨╜╨░╤Е╤Ц╨┤╨║╨░ ╤Г ╨▒╤Ц╨▒╨╗╤Ц╨╛╤В╨╡╤Ж╤Ц
+Album: undefined
+Artist: ╨Р╨│╨░╤В╨░ ╨Ъ╤А╤Ц╤Б╤В╤Ц
+Artists: [ '╨Р╨│╨░╤В╨░ ╨Ъ╤А╤Ц╤Б╤В╤Ц' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Э╨╡╤Б╤В╨░╨╣╨║╨╛_╨Т╤Б╨╡╨▓╨╛╨╗╨╛╨┤_╨в╨╛╤А╨╡╨░╨┤╨╛╤А╨╕_╨╖_╨Т╨░╤Б╤О╨║╤Ц╨▓╨║╨╕.mp3
+Title: ╨в╨╛╤А╨╡╨░╨┤╨╛╤А╨╕ ╨╖ ╨Т╨░╤Б╤О╨║╤Ц╨▓╨║╨╕
+Album: undefined
+Artist: ╨в╨╛╤А╨╡╨░╨┤╨╛╤А╨╕ ╨╖ ╨Т╨░╤Б╤О╨║╤Ц╨▓╨║╨╕
+Artists: [ '╨в╨╛╤А╨╡╨░╨┤╨╛╤А╨╕ ╨╖ ╨Т╨░╤Б╤О╨║╤Ц╨▓╨║╨╕' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨Ю╤А╨▓╨╡╨╗╨╗ ╨Ф╨╢╨╛╤А╨┤╨╢ - 1984.mp3
+Title: 1984
+Album: undefined
+Artist: ╨Ф╨╢╨╛╤А╨┤╨╢ ╨Ю╤А╨▓╨╡╨╗╨╗
+Artists: [ '╨Ф╨╢╨╛╤А╨┤╨╢ ╨Ю╤А╨▓╨╡╨╗╨╗' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨а╨╛╨╖╨┤╨╛╨▒╤Г╨┤╤М╨║╨╛ ╨Ж╤А╨╡╨╜ - ╨Ь╨╡╤А╤Ж╤Ц.mp3
+Title: ╨Ь╨╡╤А╤Ж╤Ц
+Album: undefined
+Artist: ╨Ж╤А╨╡╨╜ ╨а╨╛╨╖╨┤╨╛╨▒╤Г╨┤╤М╨║╨╛
+Artists: [ '╨Ж╤А╨╡╨╜ ╨а╨╛╨╖╨┤╨╛╨▒╤Г╨┤╤М╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨б╨║╤А╤П╨▒╤Ц╨╜_╨Ъ╤Г╨╖╤М╨╝╨░_╨Ь╤Ц╤Б╤В╨╛,_╨▓_╤П╨║╨╛╨╝╤Г_╨╜╨╡_╤Е╨╛╨┤╤П╤В╤М_╨│╤А╨╛╤И╤Ц.mp3
+Title: ╨Ь╤Ц╤Б╤В╨╛, ╨▓ ╤П╨║╨╛╨╝╤Г ╨╜╨╡ ╤Е╨╛╨┤╤П╤В╤М ╨│╤А╨╛╤И╤Ц
+Album: undefined
+Artist: ╨Ъ╤Г╨╖╤М╨╝╨░ ╨б╨║╤А╤П╨▒╤Ц╨╜
+Artists: [ '╨Ъ╤Г╨╖╤М╨╝╨░ ╨б╨║╤А╤П╨▒╤Ц╨╜' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨б╤В╨╡╨╜╨┤╨░╨╗╤М ┬л╨з╨╡╤А╨▓╨╛╨╜╨╡ ╤Ц ╤З╨╛╤А╨╜╨╡┬╗.mp3
+Title: ╨з╨╡╤А╨▓╨╛╨╜╨╡ ╤Ц ╤З╨╛╤А╨╜╨╡ (╨▓╨╕╤Б╤В╨░╨▓╨░)
+Album: undefined
+Artist: ╨б╤В╨╡╨╜╨┤╨░╨╗╤М
+Artists: [ '╨б╤В╨╡╨╜╨┤╨░╨╗╤М' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
+
+------------------------------
+FILE: ╨д╤А╨░╨╜╨║╨╛ ╨Ж╨▓╨░╨╜ - ╨б╨╛╨╣╤З╨╕╨╜╨╡ ╨║╤А╨╕╨╗╨╛.mp3
+Title: ╨б╨╛╨╣╤З╨╕╨╜╨╡ ╨║╤А╨╕╨╗╨╛
+Album: undefined
+Artist: ╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛
+Artists: [ '╨Ж╨▓╨░╨╜ ╨д╤А╨░╨╜╨║╨╛' ]
+AlbumArtist: undefined
+Track: { no: null, of: null }
+Disc: { no: null, of: null }
