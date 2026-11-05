@@ -9,7 +9,11 @@
     "organize:authors": "tsx src/organize-by-author.ts",
     "organize:authors:apply": "tsx src/organize-by-author.ts --apply",
     "migrate:structure": "tsx src/migrate-structure.ts",
-    "migrate:structure:apply": "tsx src/migrate-structure.ts --apply"
+    "migrate:structure:apply": "tsx src/migrate-structure.ts --apply",
+    "organize:list": "tsx src/organize-from-list.ts",
+    "organize:list:apply": "tsx src/organize-from-list.ts --apply",
+    "organize:ai": "tsx src/organize-with-ai.ts",
+    "organize:ai:apply": "tsx src/organize-with-ai.ts --apply"
   },
   "keywords": [],
   "author": "",
