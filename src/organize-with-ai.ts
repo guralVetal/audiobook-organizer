@@ -1,12 +1,20 @@
 
 import fs from "node:fs/promises";
 import path from "node:path";
+import { Agent, setGlobalDispatcher } from "undici";
+
+setGlobalDispatcher(
+  new Agent({
+    headersTimeout: 900000,
+    bodyTimeout: 900000,
+  })
+);
 
 const ROOT_DIR = "C:\\audio";
-const API_URL = "http://localhost:1235/v1/chat/completions";
-const MODEL = "qwen/qwen3.8-27b";
+const API_URL = "http://127.0.0.1:1235/v1/chat/completions";
+const MODEL = "qwen-3-8b-instruct";
 
-const BATCH_SIZE = 10;
+const BATCH_SIZE = 1;
 const MIN_CONFIDENCE = 0.75;
 
 const AUDIO_EXTENSIONS = new Set([
@@ -186,13 +194,29 @@ async function analyzeBatch(
     temperature: 0,
   };
 
-  const response = await fetch(API_URL, {
+ const controller = new AbortController();
+
+const timeout = setTimeout(() => {
+  controller.abort();
+}, 300000); // 5 хвилин
+
+let response: Response;
+
+try {
+  response = await fetch(API_URL, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
     },
     body: JSON.stringify(body),
+    signal: controller.signal,
   });
+} catch (error) {
+  console.error("Деталі підключення до LM Studio:", error);
+  throw error;
+} finally {
+  clearTimeout(timeout);
+}
 
   if (!response.ok) {
     throw new Error(
