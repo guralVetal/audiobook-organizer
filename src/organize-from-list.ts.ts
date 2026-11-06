@@ -233,7 +233,8 @@ async function main(): Promise<void> {
       continue;
     }
 
-    const source = matches[0];
+    // Перевірку matches.length === 1 вже зроблено вище.
+    const source = matches[0]!;
     const extension = path.extname(source).toLowerCase();
 
     const targetDir = path.join(

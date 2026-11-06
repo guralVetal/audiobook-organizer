@@ -276,8 +276,7 @@ async function main(): Promise<void> {
         results.map((item) => [item.id, item]),
       );
 
-      for (let j = 0; j < batch.length; j++) {
-        const file = batch[j];
+      for (const [j, file] of batch.entries()) {
         const result = resultMap.get(i + j);
 
         if (!result) {
