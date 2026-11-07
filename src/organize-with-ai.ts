@@ -12,7 +12,8 @@ setGlobalDispatcher(
 
 const ROOT_DIR = "C:\\audio";
 const API_URL = "http://127.0.0.1:1235/v1/chat/completions";
-const MODEL = "qwen-3-8b-instruct";
+// const MODEL = "qwen-3-8b-instruct";
+const MODEL = "qwen3.8-4b-distill";
 
 const BATCH_SIZE = 1;
 const MIN_CONFIDENCE = 0.75;

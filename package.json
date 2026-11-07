@@ -13,7 +13,8 @@
     "organize:list": "tsx src/organize-from-list.ts",
     "organize:list:apply": "tsx src/organize-from-list.ts --apply",
     "organize:ai": "tsx src/organize-with-ai.ts",
-    "organize:ai:apply": "tsx src/organize-with-ai.ts --apply"
+    "organize:ai:apply": "tsx src/organize-with-ai.ts --apply",
+    "benchmark:ai": "tsx src/benchmark-ai.ts"
   },
   "keywords": [],
   "author": "",
