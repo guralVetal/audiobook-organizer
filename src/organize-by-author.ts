@@ -49,6 +49,37 @@ const AUDIO_EXTENSIONS = new Set([
   ".wav",
 ]);
 
+// Потрібні лише теги: не вантажимо обкладинки, не скануємо файл заради тривалості.
+const PARSE_OPTIONS = {
+  duration: false,
+  skipCovers: true,
+} as const;
+
+// Кількість файлів, що читаються одночасно.
+const PARSE_CONCURRENCY = 8;
+
+async function mapWithConcurrency<T, R>(
+  items: readonly T[],
+  limit: number,
+  fn: (item: T) => Promise<R>,
+): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let next = 0;
+
+  const workers = Array.from(
+    { length: Math.min(limit, items.length) },
+    async () => {
+      while (next < items.length) {
+        const index = next++;
+        results[index] = await fn(items[index] as T);
+      }
+    },
+  );
+
+  await Promise.all(workers);
+  return results;
+}
+
 type AudioFile = {
   sourcePath: string;
   fileName: string;
@@ -130,11 +161,31 @@ async function scanFiles(): Promise<{
 
   console.log(`Знайдено аудіофайлів: ${audioFiles.length}`);
 
-  for (const entry of audioFiles) {
-    const sourcePath = path.join(INPUT_DIR, entry.name);
+  // Читаємо метадані паралельно (з обмеженням), а результати обробляємо
+  // у вихідному порядку, щоб вивід і групування лишались детермінованими.
+  const parsed = await mapWithConcurrency(
+    audioFiles,
+    PARSE_CONCURRENCY,
+    async (entry) => {
+      const sourcePath = path.join(INPUT_DIR, entry.name);
+      try {
+        return {
+          entry,
+          sourcePath,
+          metadata: await parseFile(sourcePath, PARSE_OPTIONS),
+        };
+      } catch (error) {
+        return { entry, sourcePath, error };
+      }
+    },
+  );
+
+  for (const result of parsed) {
+    const { entry, sourcePath } = result;
 
     try {
-      const metadata = await parseFile(sourcePath);
+      if (!("metadata" in result)) throw result.error;
+      const { metadata } = result;
       const title = normalize(metadata.common.title ?? "");
       const artist = normalize(metadata.common.artist ?? "");
 

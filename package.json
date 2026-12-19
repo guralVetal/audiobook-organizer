@@ -14,7 +14,9 @@
     "organize:list:apply": "tsx src/organize-from-list.ts --apply",
     "organize:ai": "tsx src/organize-with-ai.ts",
     "organize:ai:apply": "tsx src/organize-with-ai.ts --apply",
-    "benchmark:ai": "tsx src/benchmark-ai.ts"
+    "benchmark:ai": "tsx src/benchmark-ai.ts",
+    "benchmark:models": "tsx src/benchmark-models.ts",
+    "inspect": "tsx src/inspect.ts"
   },
   "keywords": [],
   "author": "",

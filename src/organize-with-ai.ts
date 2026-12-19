@@ -1,6 +1,7 @@
 
 import fs from "node:fs/promises";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { Agent, setGlobalDispatcher } from "undici";
 
 setGlobalDispatcher(
@@ -11,12 +12,58 @@ setGlobalDispatcher(
 );
 
 const ROOT_DIR = "C:\\audio";
-const API_URL = "http://127.0.0.1:1235/v1/chat/completions";
+const API_URL = "http://127.0.0.1:1234/v1/chat/completions";
+
+// Налаштування підібрані бенчмарком (src/benchmark-models.ts,
+// звіт: benchmark/model-comparison.json):
+//   qwen3.8-4b-distill, без міркувань, пакети по 10 + очищення назв
+//   → ~2.3 с/файл, ~92% повністю правильних результатів.
+// Точніша, але ~5 разів повільніша альтернатива (95%, ~11.5 с/файл):
 // const MODEL = "qwen-3-8b-instruct";
 const MODEL = "qwen3.8-4b-distill";
 
-const BATCH_SIZE = 1;
+// Пакетами модель краще визначає авторів і не обробляє
+// системний промпт заново для кожного файлу.
+const BATCH_SIZE = 10;
 const MIN_CONFIDENCE = 0.75;
+
+// Параметри завантаження моделі. --parallel 1 критичний для GPU з 4 ГБ:
+// з 4 слотами (типово) кеш контексту не вміщується у VRAM і генерація
+// сповільнюється приблизно втричі.
+const LMS_LOAD_ARGS = ["--gpu", "max", "-c", "6144", "--parallel", "1"];
+
+// Вимикає міркування (reasoning): у ~4 рази менше токенів на файл,
+// без втрати точності в пакетному режимі.
+const REASONING_PARAMS = { reasoning_effort: "none" };
+
+// Структурований вивід гарантує валідний JSON потрібної форми.
+const RESPONSE_FORMAT = {
+  type: "json_schema",
+  json_schema: {
+    name: "audiobooks",
+    strict: true,
+    schema: {
+      type: "object",
+      properties: {
+        items: {
+          type: "array",
+          items: {
+            type: "object",
+            properties: {
+              id: { type: "integer" },
+              author: { type: ["string", "null"] },
+              title: { type: ["string", "null"] },
+              part: { type: "integer" },
+              confidence: { type: "number" },
+            },
+            required: ["id", "author", "title", "part", "confidence"],
+          },
+        },
+      },
+      required: ["items"],
+    },
+  },
+};
 
 const AUDIO_EXTENSIONS = new Set([
   ".mp3",
@@ -71,6 +118,58 @@ function safeName(value: string): string {
   }
 
   return result;
+}
+
+const PART_WORDS = String.raw`(?:частина|част\.?|ч\.?|розділ|глава|part|chapter)`;
+
+// Без міркувань модель іноді лишає в назві номер частини або службові
+// слова ("Три товариші, част. 3", "Тигролови (аудіокнига українською) 01").
+function cleanTitle(title: string): string {
+  return title
+    .replace(/\(?\s*(?:аудіокнига|audiobook)(?:\s+українською)?\s*\)?/giu, " ")
+    .replace(
+      new RegExp(String.raw`[\s,.\-–—(]*${PART_WORDS}\s*[\dIVXLC]+\s*\)?\s*$`, "iu"),
+      "",
+    )
+    .replace(/\s+\d{1,3}$/u, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Завантажує модель у LM Studio з потрібними параметрами,
+// якщо вона ще не завантажена або завантажена з кількома слотами.
+function ensureModelLoaded(): void {
+  type LoadedModel = { identifier: string; parallel?: number };
+  let loaded: LoadedModel[];
+
+  try {
+    loaded = JSON.parse(
+      execFileSync("lms", ["ps", "--json"], { encoding: "utf8" }),
+    );
+  } catch {
+    console.warn(
+      "Не вдалося викликати lms — переконайся, що модель завантажена " +
+        `з параметрами: lms load ${MODEL} ${LMS_LOAD_ARGS.join(" ")}`,
+    );
+    return;
+  }
+
+  const current = loaded.find((m) => m.identifier === MODEL);
+
+  if (current?.parallel === 1) return;
+
+  if (current) {
+    console.log(
+      `Модель завантажена з parallel=${current.parallel} — перезавантажую з parallel=1…`,
+    );
+    execFileSync("lms", ["unload", MODEL], { stdio: "ignore" });
+  } else {
+    console.log(`Завантажую модель ${MODEL}…`);
+  }
+
+  execFileSync("lms", ["load", MODEL, ...LMS_LOAD_ARGS, "-y"], {
+    stdio: "ignore",
+  });
 }
 
 async function getAudioFiles(dir: string): Promise<AudioFile[]> {
@@ -178,6 +277,13 @@ async function analyzeBatch(
 - confidence — число від 0 до 1.
 - Поверни результат для кожного id.
 - Не об'єднуй різні книги.
+- Автора завжди записуй у форматі "Ім'я Прізвище", навіть якщо в назві
+  файлу спочатку йде прізвище: "Шевчук Валерій" → "Валерій Шевчук",
+  "Мопассан_Гі_де" → "Гі де Мопассан". Псевдоніми залишай як є.
+- Номер частини — це лише окрема позначка після назви книги
+  (ч1, частина 3, розділ XII, part 2, глава 4, число в кінці).
+  Слова "частина", "розділ" чи числівники, що є частиною самої назви,
+  не є номером частини: "П'ята частина світу" → part 1.
 `;
 
   const body = {
@@ -193,6 +299,9 @@ async function analyzeBatch(
       },
     ],
     temperature: 0,
+    max_tokens: 300 + files.length * 120,
+    ...REASONING_PARAMS,
+    response_format: RESPONSE_FORMAT,
   };
 
  const controller = new AbortController();
@@ -239,7 +348,10 @@ try {
     throw new Error("Порожня відповідь від Qwen");
   }
 
-  return extractJson(content);
+  return extractJson(content).map((item) => ({
+    ...item,
+    title: item.title ? cleanTitle(item.title) || null : item.title,
+  }));
 }
 
 async function main(): Promise<void> {
@@ -258,6 +370,9 @@ async function main(): Promise<void> {
     console.log("Аудіофайлів не знайдено.");
     return;
   }
+
+  ensureModelLoaded();
+  const startedAt = Date.now();
 
   const planned: PlannedMove[] = [];
   const review: string[] = [];
@@ -371,6 +486,9 @@ async function main(): Promise<void> {
   console.log(`Знайдено файлів: ${files.length}`);
   console.log(`Готові до переміщення: ${planned.length}`);
   console.log(`Потребують перевірки: ${review.length}`);
+  console.log(
+    `Час аналізу: ${((Date.now() - startedAt) / 1000).toFixed(1)} с`,
+  );
 
   if (!apply) {
     console.log("\nЦе попередній перегляд. Файли не змінювалися.");
