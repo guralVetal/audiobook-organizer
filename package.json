@@ -19,8 +19,8 @@
     "inspect": "tsx src/inspect.ts"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "guralVetal",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "music-metadata": "^12.3.4",
